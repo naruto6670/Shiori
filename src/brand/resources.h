@@ -1,0 +1,5 @@
+#pragma once
+#define IDI_SHIORI 101
+#define IDI_SHIORI_IDLE 102
+#define IDI_SHIORI_PAUSE 103
+#define IDI_SHIORI_SKIP 104

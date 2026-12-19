@@ -1,0 +1,31 @@
+#pragma code_page(65001)
+#include <winver.h>
+#include "resources.h"
+
+IDI_SHIORI       ICON "shiori.ico"
+IDI_SHIORI_IDLE  ICON "idle.ico"
+IDI_SHIORI_PAUSE ICON "pause.ico"
+IDI_SHIORI_SKIP  ICON "skip.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileVersion", "0.1.0.0"
+            VALUE "FileDescription", "栞 Shiori · Galgame 手柄映射"
+            VALUE "InternalName", "Shiori"
+            VALUE "OriginalFilename", "Shiori.exe"
+            VALUE "ProductName", "栞 Shiori"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

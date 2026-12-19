@@ -1,0 +1,12 @@
+build*/
+out/
+.vs/
+.vscode/
+design/
+/*.png
+config.json
+CMakeUserPresets.json
+node_modules/
+*.exe
+*.zip
+*.log
